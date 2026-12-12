@@ -1,4 +1,4 @@
-# Hi I'm Yash
+# Open Source
 -I’m currently pursuing MTech
 
 ## Hacktoberfest 2026 pins
